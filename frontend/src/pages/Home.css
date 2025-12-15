@@ -1,0 +1,13 @@
+.dashboard {
+  min-height: 100vh;
+  padding: 60px;
+  background: radial-gradient(circle at top, #1e1b4b, #020617);
+  display: flex;
+  gap: 50px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 40px;
+}
